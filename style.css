@@ -1,0 +1,425 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #090507;
+    --red: #b51f3b;
+    --soft: #e9a9b5;
+    --white: #f8edf0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+.topbar {
+    height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.brand {
+    font: 600 29px 'Cormorant Garamond', serif;
+    color: white;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #d83d5c;
+}
+
+.top-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.top-actions button {
+    border: 1px solid #ffffff25;
+    background: #ffffff08;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.top-actions button:hover {
+    background: #a51d3b;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 22px 80px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #4a0c1c55,
+            transparent 70%
+        );
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #d47a8d;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.eyebrow span {
+    width: 34px;
+    height: 1px;
+    background: #a83b53;
+}
+
+.pretitle {
+    margin-top: 44px;
+    color: #c6aeb5;
+    font: italic 22px 'Cormorant Garamond', serif;
+}
+
+.hero h1 {
+    font: 400 clamp(62px, 11vw, 130px) 'Cormorant Garamond', serif;
+    margin: 15px 0 22px;
+}
+
+.hero h1 em {
+    color: #e6a1af;
+    text-shadow: 0 0 45px #c32b4c55;
+}
+
+.hero h1 span {
+    color: #c83251;
+    font-size: 24px;
+    vertical-align: top;
+}
+
+.hero-subtitle {
+    max-width: 480px;
+    color: #bcaeb3;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.discover-btn {
+    margin-top: 42px;
+    border: 1px solid #a83b53;
+    color: white;
+    text-decoration: none;
+    padding: 15px 23px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.discover-btn:hover {
+    background: #9d1e3a;
+    transform: translateY(-3px);
+}
+
+.scroll-note {
+    position: absolute;
+    bottom: 34px;
+    color: #796b71;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+/* QUOTE */
+
+.quote-section {
+    text-align: center;
+    padding: 125px 24px;
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #14070c,
+        transparent
+    );
+}
+
+.quote-mark {
+    font: 100px 'Cormorant Garamond', serif;
+    color: #9e2944;
+}
+
+.quote {
+    max-width: 720px;
+    margin: 20px auto 30px;
+    font: italic clamp(25px, 4vw, 39px) 'Cormorant Garamond', serif;
+    line-height: 1.45;
+    color: #f0dce2;
+}
+
+.quote-line {
+    display: block;
+    width: 42px;
+    height: 1px;
+    background: #b33b56;
+    margin: 0 auto 17px;
+}
+
+.quote-caption {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #b77a88;
+}
+
+/* LETTER */
+
+.letter-section,
+.moments-section {
+    max-width: 980px;
+    margin: auto;
+    padding: 90px 24px;
+}
+
+.section-label {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    color: #c67c8d;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.letter-card {
+    max-width: 720px;
+    margin: 38px auto 0;
+    padding: 60px;
+    border: 1px solid #8d30451c;
+    background: linear-gradient(145deg, #1b0b12, #10070b);
+    box-shadow: 0 25px 100px #0008;
+}
+
+.letter-top {
+    text-align: center;
+    color: #c97b8d;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.letter-card h2 {
+    font: italic 38px 'Cormorant Garamond', serif;
+    color: #f0b7c3;
+    margin: 40px 0 22px;
+}
+
+.letter-copy p {
+    font-size: 14px;
+    line-height: 2.1;
+    color: #cbbdc2;
+    margin-bottom: 17px;
+}
+
+.signature {
+    margin-top: 35px;
+    color: #aa969e;
+    font: italic 18px 'Cormorant Garamond', serif;
+}
+
+.signature strong {
+    color: #c63856;
+    margin-left: 10px;
+}
+
+/* WISHES */
+
+.moments-title {
+    text-align: center;
+    font: 500 50px 'Cormorant Garamond', serif;
+    margin: 27px 0 45px;
+    color: #f1dce2;
+}
+
+.wish-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.wish-card {
+    text-align: center;
+    padding: 36px 22px;
+    background: linear-gradient(150deg, #1c0c13, #10070b);
+    border: 1px solid #ffffff0d;
+    transition: .3s;
+}
+
+.wish-card:hover {
+    transform: translateY(-7px);
+    border-color: #a33a50;
+}
+
+.wish-card > span {
+    font-size: 25px;
+    color: #d15a73;
+}
+
+.wish-card h3 {
+    font: 27px 'Cormorant Garamond', serif;
+    margin: 16px 0 10px;
+    color: #efb5c1;
+}
+
+.wish-card p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: #a99aa0;
+}
+
+/* ENDING */
+
+.ending-section {
+    text-align: center;
+    padding: 105px 20px 120px;
+    background: radial-gradient(
+        ellipse at center,
+        #4b0d1c66,
+        transparent 65%
+    );
+}
+
+.ending-heart {
+    font-size: 35px;
+    color: #d23b5b;
+    animation: beat 1.7s infinite;
+}
+
+@keyframes beat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    12% {
+        transform: scale(1.13);
+    }
+
+    24% {
+        transform: scale(1);
+    }
+}
+
+.ending-small {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #c47c8d;
+    margin: 25px 0 17px;
+}
+
+.ending-section h2 {
+    font: italic 52px 'Cormorant Garamond', serif;
+    color: #f1c2cc;
+}
+
+.ending-sub {
+    font-size: 12px;
+    color: #b6a4aa;
+    margin-top: 12px;
+}
+
+.surprise-btn {
+    margin-top: 34px;
+    background: #a51e3d;
+    color: white;
+    border: 1px solid #c34b65;
+    padding: 14px 22px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.surprise-btn:hover {
+    background: #c12a4c;
+}
+
+.surprise-message {
+    max-width: 440px;
+    margin: 20px auto;
+    color: #e5a6b5;
+    font: italic 21px 'Cormorant Garamond', serif;
+    opacity: 0;
+    transition: .5s;
+}
+
+.surprise-message.show {
+    opacity: 1;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #ffffff0d;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    color: #75666d;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+/* HEART CANVAS */
+
+#heartsCanvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+
+    .topbar {
+        padding: 0 5%;
+    }
+
+    .hero {
+        min-height: 750px;
+    }
+
+    .letter-card {
+        padding: 35px 25px;
+    }
+
+    .wish-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ending-section h2 {
+        font-size: 42px;
+    }
+
+    footer {
+        padding: 22px 5%;
+    }
+}
